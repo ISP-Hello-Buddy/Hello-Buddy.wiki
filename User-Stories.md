@@ -18,7 +18,7 @@ When I click on the “join” button that is on the certain event,
 Then I will join the event and appear as a member.
 
 - [ ] Given that I want to join fully joined events, 
-When I want click on the “join” button that is on the certain event, 
+When I click on the “join” button that is on the certain event, 
 Then the join button won’t be clickable and I won’t be able to join the event.
 
 
