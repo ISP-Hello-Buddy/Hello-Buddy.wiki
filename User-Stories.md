@@ -3,6 +3,10 @@ As a visitor, I want to create an event, so that others can join my event.
 
 ### Acceptance Criteria:
 - [ ] Given that I'm an authenticated user, When I create an event, Then others can join my event.
+- [ ] Given that I'm an authenticated user and wanted to view event’s member,
+When I create an event,
+Then I see who has joined my event.
+
 
 
 # Join events.
