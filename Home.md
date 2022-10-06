@@ -1,3 +1,3 @@
 Welcome to the Hello-Buddy wiki!
 
-- User Stories
+* [[User Stories]]
