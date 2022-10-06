@@ -13,7 +13,14 @@ Then I see who has joined my event.
 As a visitor, I want to join an event, so that I can join other’s events.
 
 ### Acceptance Criteria:
-- [ ] Given that I want to join other’s events, When I click on the “join” button that is on the certain event, Then my user will join the event and appear as the member.
+- [ ] Given that I want to join other’s events, 
+When I click on the “join” button that is on the certain event, 
+Then I will join the event and appear as a member.
+
+- [ ] Given that I want to join fully joined events, 
+When I want click on the “join” button that is on the certain event, 
+Then the join button won’t be clickable and I won’t be able to join the event.
+
 
 
 ## 3. Categorize events.
