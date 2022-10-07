@@ -27,5 +27,5 @@ then the join button won’t be clickable and I won’t be able to join the even
 As a visitor, I want to select a type of event, so that I can find companions with common interests.
 
 ### Acceptance Criteria:
-- [ ] Given that I want to join a “sport” event, When I select the “category” radio type button and select “sport”, Then the shown event will only filter sport type event.
+- [ ] Given that I want to join a “sport” event, when I select the “category” radio type button and select “sport”, then the shown event will only filter sport type event.
 
