@@ -2,10 +2,10 @@
 As a visitor, I want to create an event, so that others can join my event.
 
 ### Acceptance Criteria:
-- [ ] Given that I'm an authenticated user, When I create an event, Then others can join my event.
+- [ ] Given that I'm an authenticated user, when I create an event, then others can join my event.
 - [ ] Given that I'm an authenticated user and wanted to view event’s member,
-When I create an event,
-Then I see who has joined my event.
+when I create an event,
+then I see who has joined my event.
 
 
 
@@ -14,12 +14,12 @@ As a visitor, I want to join an event, so that I can join other’s events.
 
 ### Acceptance Criteria:
 - [ ] Given that I want to join other’s events, 
-When I click on the “join” button that is on the certain event, 
-Then I will join the event and appear as a member.
+when I click on the “join” button that is on the certain event, 
+then I will join the event and appear as a member.
 
 - [ ] Given that I want to join fully joined events, 
-When I click on the “join” button that is on the certain event, 
-Then the join button won’t be clickable and I won’t be able to join the event.
+when I click on the “join” button that is on the certain event, 
+then the join button won’t be clickable and I won’t be able to join the event.
 
 
 
