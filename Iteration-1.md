@@ -4,28 +4,28 @@ The objective of this iteration is to completely write the proposal of the proje
 
 
 ## Features
-- GitHub repository.
-- Project proposal.
-- Document wiki page.
-- Screen mockup.
+1. GitHub repository.
+2. Project proposal.
+3. Document wiki page.
+4. Screen mockup.
 
 
 ## Milestone
-- Complete the project proposal and TA or Professor approve this project.
-- Complete wiki pages and plan.
+1. Complete the project proposal and TA or Professor approve this project.
+2. Complete wiki pages and plan.
 
 
 ## Tasks
-- Create a GitHub repository.
-- Write a project proposal.
-- Make a screen mockup.
-- Write wiki documents page.
+1. Create a GitHub repository.
+2. Write a project proposal.
+3. Make a screen mockup.
+4. Write wiki documents page.
 
 ## Evaluation Criteria
-- Have your project repository of [Hello-Buddy](https://github.com/ISP-Hello-Buddy) project.
-- Project proposal is completed.
-- All of the important pages are covered by screen mockups.
-- There are wiki documents in the GitHub repository.
+1. Have your project repository of [Hello-Buddy](https://github.com/ISP-Hello-Buddy) project.
+2. Project proposal is completed.
+3. All of the important pages are covered by screen mockups.
+4. There are wiki documents in the GitHub repository.
 
 ## Retrospective Summary
 In this iteration, we create a GitHub repository for this project and a complete wiki document and screen mockup.
