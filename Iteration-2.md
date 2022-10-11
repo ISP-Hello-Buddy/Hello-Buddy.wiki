@@ -1,7 +1,7 @@
 
 ## Goal
 The objective of this iteration is to completely initialize Hello Buddy webpage and Create a tab bar for the webpage.
-and add different options for websites such as a tab bar containing a category for filter events that user to want, about us, creating an event, login, and logout menu.
+and add different options for websites such as a tab bar containing a category for filter events that user wants, about us, creating an event, login, and logout menu.
 
 
 
@@ -25,7 +25,7 @@ and add different options for websites such as a tab bar containing a category f
 ## Evaluation Criteria
 1. User can create accounts, login, and logout.
 2. Have the main website page.
-3. The user can filter events that the user to wanted.
+3. The user can filter events that the user wants.
 4. Have the tab bar of the website containing a category, about us, creating an event, login, and logout menu.
 
 ## Retrospective Summary
