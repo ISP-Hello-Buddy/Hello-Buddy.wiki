@@ -1,4 +1,4 @@
-## 1. Create events.
+### 1. Create events.
 As a visitor, I want to create an event, so that others can join the event.
 
 #### Acceptance Criteria:
@@ -9,7 +9,7 @@ then I see who has joined my event.
 
 
 
-## 2. Join events.
+### 2. Join events.
 As a visitor, I want to join an event, so that I can join other’s events.
 
 #### Acceptance Criteria:
@@ -23,7 +23,7 @@ then the join button won’t be clickable and I won’t be able to join the even
 
 
 
-## 3. Categorize events.
+### 3. Categorize events.
 As a visitor, I want to select a type of event, so that I can find companions with common interests.
 
 #### Acceptance Criteria:
