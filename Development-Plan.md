@@ -36,13 +36,28 @@ Iteration | Features
 
 teration | Milestone
 -- | --
-1 | Application displays a list of active polls and allows voting on each poll.
-  | Application shows total "votes" for each choice in a poll. Results are persistent across restart.
-2 | Ending date of a poll is enforced.
-  | User can easily return to polls list from any page. Does not need to use browser "Back" button.
-  | If a URL of unpublished poll is entered, user is redirected to polls list page.
-3 | Users can login and logout.
-  | Logged-in users can vote, but allowed only 1 vote per poll. User can change his/her vote on a poll.
+1 | Complete project proposal and TA or Professor approve this project. 
+  | Complete wiki pages and plan.
+2 | Hello Buddy web page is initialized and tab bar is created on the web page.
+3 | Users can login, logout and register.
+  | Users can login via Facebook or Google. Login, logout and register web pages are created.
+  | Users can click the login menu on the tab bar to link to the login page and register also.
+4 | Users can click the create event menu to create their own event.
+  | Users can add the details on their own event.
+5 | Users can choose their own type of events.
+  | Users can choose the type of the category to separate the events.
+  | All events on the first page.
+  | Users can join and leave the events.
+  | The events will disappear when the event is over.
+6 | The UI of the webpage looks great.
+  | Users can limit a person to join their own event.
+  | Show popup when the event is full.
+  | Owner of the event can delete the event.
+7 | Users can view events even if they are not logged in.
+  | To check who joined the events, users have to login first.
+  | Users can edit profiles.
+  | History of odd events shown on the profile.
+8 | Users can join the events if they have a card.
 
 ## Software Process
 
