@@ -9,11 +9,6 @@ The objective of this iteration is to completely write the proposal of the proje
 3. Document wiki page.
 4. Screen mockup.
 
-
-## Milestone
-
-
-
 ## Tasks
 1. Create a GitHub repository.
 2. Write a project proposal.
@@ -25,8 +20,8 @@ The objective of this iteration is to completely write the proposal of the proje
 2. Project proposal is completed.
 3. All of the important pages are covered by screen mockups.
 4. There are wiki documents in the GitHub repository.
-1. Complete the project proposal and TA or Professor approve this project.
-2. Complete wiki pages and plan.
+5. Complete the project proposal and TA or Professor approve this project.
+6. Complete wiki pages and plan.
 
 ## Retrospective Summary
 In this iteration, we create a GitHub repository for this project and a complete wiki document and screen mockup.
