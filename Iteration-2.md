@@ -16,9 +16,9 @@ and add a tab bar containing a category for filter events that the user wants (T
 4. Add content such as category, about us, creating an event, register, log in, and log out menu to the tab bar. 
 
 ## Evaluation Criteria
-1. Have the main website page.
-2. Have the tab bar of the website containing a category, about us, creating an event, login, and logout menu.
-3. Hello Buddy web page is initialized and a tab bar is created on the web page. 
+- Have the main website page.
+- Have the tab bar of the website containing a category, about us, creating an event, login, and logout menu.
+- Hello Buddy web page is initialized and a tab bar is created on the web page. 
 
 ## Retrospective Summary
 
