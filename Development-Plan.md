@@ -1,4 +1,4 @@
-The application will be implemented in 8 iterations. Each iteration has a duration of 1 week.
+The application will be implemented in 9 iterations. Each iteration has a duration of 1 week.
 
 ## Timeline
 
@@ -30,6 +30,10 @@ Iteration | Features
   | Create edit profile functions and display history of events that you joined on profile.
 8 | Create a keycard condition.
   | Keycard is what the user uses to book an activity, conditionally, by On that day, users will get 1 card and disappear if not used on that day to prevent users from booking multiple events and not going, there will be penalties for those users.
+  | Project deployed to cloud and available for use.
+  | Fix all reported defects.
+9 | Project presentation.
+  | Fix any remaining defects, polish site & documentation.
 
 
 ## Milestones
@@ -58,6 +62,11 @@ teration | Milestone
   | Users can edit profiles.
   | History of odd events shown on the profile.
 8 | Users can join the events if they have a card.
+  | Project available for use.  
+  | All reported defects are fixed.
+9 | Project was presented to the professor.
+  | Any remaining defects are fixed.
+
 
 ## Software Process
 
