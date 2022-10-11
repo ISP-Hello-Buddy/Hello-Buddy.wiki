@@ -1,6 +1,6 @@
 
 ## Goal
-The objective of this iteration is to completely user can create an account and user can log in and log out of the user account and a new feature in the tab bar(login logout and register).
+The objective of this iteration is to completely user can create an account and user can log in and log out of the user account and a new feature in the tab bar (login, logout, and register).
  
 ## Features
 1. New option in the tab bar.
