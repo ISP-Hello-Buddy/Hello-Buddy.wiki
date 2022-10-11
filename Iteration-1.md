@@ -22,10 +22,10 @@ The objective of this iteration is to completely write the proposal of the proje
 - Write wiki documents page.
 
 ## Evaluation Criteria
-- Have your project repository of this project [Hello-Buddy](https://github.com/ISP-Hello-Buddy)
+- Have your project repository of [Hello-Buddy](https://github.com/ISP-Hello-Buddy) project.
 - Project proposal is completed.
 - All of the important pages are covered by screen mockups.
 - There are wiki documents in the GitHub repository.
 
 ## Retrospective Summary
-
+In this iteration, we create a GitHub repository for this project and a complete wiki document and screen mockup.
