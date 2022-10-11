@@ -17,17 +17,17 @@ Iteration | Features
   | Login menu on the tab bar can link to the login page and register also.
 4 | Enable users to create their own events.
   | Users can add details such as date, time, place,  picture and type of the event on their own events.
-  | Link the create events menu to the create event page.
+  | Link the create events menu to the create event page.
 5 | Create a category of the events and let users choose their own type of category in their events.
   | Display all events shown on the first page.
-  | Create the join and leave button.
-  | When the event is over, it will disappear on the webpage.
+  | Create the join and leave button.
+  | When the event is over, it will disappear on the webpage.
 6 | Improve the UI of the webpage.
   | Let the users limit a person to join the events if the event is full the web page will pop up a message  “This event is full”.
   | Create delete button to let the owner of the events can delete the event in case anyone does not join yet.
 7 | Allow everyone to view events.
   | Only logged in users can check who joined the events.
-  | Create edit profile functions and display history of events that you joined on profile.
+  | Create edit profile functions and display history of events that you joined on profile.
 8 | Create a keycard condition.
   | Keycard is what the user uses to book an activity, conditionally, by On that day, users will get 1 card and disappear if not used on that day to prevent users from booking multiple events and not going, there will be penalties for those users.
 
