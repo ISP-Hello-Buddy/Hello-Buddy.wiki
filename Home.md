@@ -1,5 +1,5 @@
 Welcome to the Hello-Buddy wiki!
-
+## Project documentation
 * [[Vision Statement]]
 * [[User Stories]]
 * [[Requirements]]
