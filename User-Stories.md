@@ -1,7 +1,7 @@
 ### 1. Create events.
 As a visitor, I want to create an event, so that others can join the event.
 
-#### Acceptance Criteria:
+Acceptance Criteria:
 - [ ] Given that I'm an authenticated user, when I create an event, then others can join my event.
 - [ ] Given that I'm an authenticated user and wanted to view the event’s members
 when I create an event,
