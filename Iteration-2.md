@@ -1,7 +1,7 @@
 
 ## Goal
 The objective of this iteration is to completely initialize Hello Buddy webpage and Create a tab bar for the webpage.
-and add a tab bar containing a category for filter events that the user wants (To do in interation5), about us, creating an event, register, login, and logout menu.
+and add a tab bar containing a category for filter events that the user wants, about us, creating an event, register, login, and logout menu.
 
 
 ## Features
@@ -12,7 +12,7 @@ and add a tab bar containing a category for filter events that the user wants (T
 ## Tasks
 1. Create the main website page.
 2. Create the tab bar of the website.
-3. Add content such as category, about us, creating an event, register, log in, and log out menu to the tab bar. 
+3. Add tab bar content.
 
 ## Evaluation Criteria
 - Have the main website page.
@@ -20,4 +20,4 @@ and add a tab bar containing a category for filter events that the user wants (T
 - Hello Buddy web page is initialized and a tab bar is created on the web page. 
 
 ## Retrospective Summary
-
+In this iteration we create webpage of hello-buddy and also create tab bar for the menu.
