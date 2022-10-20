@@ -5,16 +5,16 @@ The objective of this iteration is to completely user can create an account and 
 ## Features
 1. New option in the tab bar.
 2. Users are able to create accounts, log in, and log out.
-3. Link the user account by using a Facebook account or Google account. 
 
 
 ## Tasks
 1. Enable user authentication.
 2. Initialize login, logout, and register webpage.
 3. To do a website can create a new account (register), login, logout 
-4. Link user's account using Facebook or Google accounts for access.
 5. Login menu on the tab bar can link to the login page and register also.
 6. Create Unitest of user authentication.
+7. Create about us webpage.
+8. Create user profile.
 
   
 ## Evaluation Criteria
@@ -24,4 +24,5 @@ The objective of this iteration is to completely user can create an account and 
 
 
 ## Retrospective Summary
+In this iteration we implement button on the tab bar and create event function.
 
