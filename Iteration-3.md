@@ -5,6 +5,8 @@ The objective of this iteration is to completely user can create an account and 
 ## Features
 1. New option in the tab bar.
 2. Users are able to create accounts, log in, and log out.
+3. Users have to login before create an event.
+
 
 
 ## Tasks
