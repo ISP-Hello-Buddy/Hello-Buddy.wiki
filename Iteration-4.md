@@ -8,6 +8,7 @@ The objective of this iteration is to completely user can sort the event by type
 3. Users can join and leave the events.
 4. Users can create their profile.
 5. Users can see their event history.
+6. Users can add picture to their event
     
 
 
@@ -18,9 +19,6 @@ The objective of this iteration is to completely user can sort the event by type
 4. Make webpage look nice and clean.
 5. Profile user page have to show history event from each user.
  
-
-  
-## Evaluation Criteria
 
 
 
