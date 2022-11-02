@@ -18,6 +18,7 @@ The objective of this iteration is to completely user can sort the event by type
 3. Display all events shown on the first page.
 4. Make webpage look nice and clean.
 5. Profile user page have to show history event from each user.
+6. Add calendar to create event page to make webpage look easy to user.
  
 
 
