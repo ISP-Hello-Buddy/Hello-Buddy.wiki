@@ -5,7 +5,9 @@ The objective of this iteration is to completely user can create an account and 
 ## Features
 1. New option in the tab bar.
 2. Users are able to create accounts, log in, and log out.
-3. Users have to login before create an event.
+3. Users can create event.
+4. Users can add detail for their own event.
+5. Users have to login before create an event.
 
 
 
@@ -17,12 +19,19 @@ The objective of this iteration is to completely user can create an account and 
 6. Create Unitest of user authentication.
 7. Create about us webpage.
 8. Create user profile.
+9. Initialize create event feature.
+10. Login required before create event.
+11. User can add detail to event.
+12. Improve UI.
+13. Improve navigation between pages.
 
   
 ## Evaluation Criteria
 - Users can log in, log out, and register.
 - Users can log in via Facebook or Google. Login, logout, and register web pages are created.
 - Users can click the login menu on the tab bar to link to the login page and register also.
+- Users can create their own event.
+- Users can add detail to their own event such as date, time, place and type.
 
 
 ## Retrospective Summary
