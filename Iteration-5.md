@@ -11,4 +11,4 @@ The objective of this iteration is to completely when some event is full another
  
 ## Evaluation criteria
 1. When the event is full. It will show `FULL` that users can not join.
-2. When you are the host of that event. It will show 'YOU ARE HOST' and you can not join that event.
+2. When you are the host of that event. It will show `YOU ARE HOST` and you can not join that event.
