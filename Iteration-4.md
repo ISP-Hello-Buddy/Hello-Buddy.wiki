@@ -19,10 +19,10 @@ The objective of this iteration is to completely user can sort the event by type
 6. Initialize admin to create event on admin page.
 
 ## Evaluation criteria
-1. Users can choose category to sort event.
-2. Users can join and leave the event.
-3. Users can add picture to their own event.
-4. Admin can create event on admin page.
+- Users can choose category to sort event.
+- Users can join and leave the event.
+- Users can add picture to their own event.
+- Admin can create event on admin page.
 
  
 
