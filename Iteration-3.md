@@ -10,7 +10,6 @@ The objective of this iteration is to completely user can create an account and 
 5. Users have to login before create an event.
 
 
-
 ## Tasks
 1. Enable user authentication.
 2. Initialize login, logout, and register webpage.
