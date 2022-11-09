@@ -20,4 +20,3 @@ and add a tab bar containing a category for filter events that the user wants, a
 - Hello Buddy web page is initialized and a tab bar is created on the web page. 
 
 ## Retrospective Summary
-In this iteration we create webpage of hello-buddy and also create tab bar for the menu.
