@@ -4,6 +4,9 @@ Welcome to the Hello-Buddy wiki!
 * [[User Stories]]
 * [[Requirements]]
 * [[Development plan]]
+* [[Code Review]]
+
+
 
 ## Iteration Plan
 * [[Iteration 1]]
