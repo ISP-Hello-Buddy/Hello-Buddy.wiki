@@ -1,5 +1,4 @@
-## [Code Review Checklist
-](https://docs.google.com/document/d/1RFhCYMuJuZ3QQoBI4gucfbdxvh8CyPY8-IAQZVW8HFE/edit?usp=sharing)
+## [Code Review Checklist](https://docs.google.com/document/d/1RFhCYMuJuZ3QQoBI4gucfbdxvh8CyPY8-IAQZVW8HFE/edit?usp=sharing)
 
 ### Code Formatting
 - [ ] Flake8 has been run with no errorsMethods and functions have docstrings.
