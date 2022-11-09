@@ -34,5 +34,4 @@ The objective of this iteration is to completely user can create an account and 
 
 
 ## Retrospective Summary
-In this iteration we implement button on the tab bar and create event function.
 
