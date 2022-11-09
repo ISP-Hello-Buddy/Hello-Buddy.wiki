@@ -2,8 +2,12 @@
 
 Topic | Checklist
 -- | --
-Code Formatting | *  Flake8 has been run with no errorsMethods and functions have docstrings. *  Classes have docstrings unless their purpose is immediately obvious. * Comments and docstrings add non-obvious and helpful information that is not already present in the naming of functions and variables.Type Hints.
-Error Handling | * Are error messages cover all errors? * Is error handling done the correct way?Are error messages user-friendly?
+Code Formatting | Flake8 has been run with no errorsMethods and functions have docstrings.
+                | Classes have docstrings unless their purpose is immediately obvious.
+                | Comments and docstrings add non-obvious and helpful information that is not already present in the naming of functions and variables.
+                | Type Hints.
+Error Handling | Are error messages cover all errors? 
+               | Is error handling done the correct way?Are error messages user-friendly?
 Exception Handling | *  Is any value can be a null value? * Check invalid format values.
 Readability | *  Was the code easy to understand?
 Security | *  Are authorization and authentication handled in the right way?
