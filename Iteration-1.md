@@ -24,4 +24,3 @@ The objective of this iteration is to completely write the proposal of the proje
 6. Complete wiki pages and plan.
 
 ## Retrospective Summary
-In this iteration, we create a GitHub repository for this project and a complete wiki document and screen mockup.
