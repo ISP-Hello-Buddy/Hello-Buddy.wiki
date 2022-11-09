@@ -4,7 +4,10 @@ Welcome to the Hello-Buddy wiki!
 * [[User Stories]]
 * [[Requirements]]
 * [[Development plan]]
+
+## Code Review
 * [[Code Review]]
+* [Summary](https://docs.google.com/document/d/1nu7uUv_mmL0KtEfbb8aDok8sVXAqvJvsyUHIno5fWPY/edit?usp=sharing)
 
 
 
