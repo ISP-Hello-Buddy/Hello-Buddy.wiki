@@ -58,7 +58,7 @@ Step | Activity | Description
 
 <meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-f742c0f5-7fff-5c18-bfc8-2e47ade48ca9"><div dir="ltr" style="margin-left:0pt;" align="left">
 
-Exit criteria | All team members understand how code works in the program. All code has been reformatted by flake8 for code to read easily.- All code has been followed by a code review checklist.
+Exit criteria | All team members understand how code works in the program. All code has been reformatted by flake8 for code to read easily. All code has been followed by a code review checklist.
 -- | --
 
 
