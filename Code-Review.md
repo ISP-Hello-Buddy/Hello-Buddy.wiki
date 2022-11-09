@@ -49,9 +49,9 @@ Entry criteria | All team members should understand the whole program including 
 
 Step | Activity | Description
 -- | -- | --
-1 | Preparation | - Creating Code Review checklist for improving code’s quality.
-2 | Perform The Review | - Follow the steps of the checklist.- Correct all defects.
-3 | Follow-up | - Team members will re-check the code with the fixed issue. The unfixed will be further discussed.
+1 | Preparation | Creating Code Review checklist for improving code’s quality.
+2 | Perform The Review | Follow the steps of the checklist. Correct all defects.
+3 | Follow-up | Team members will re-check the code with the fixed issue. The unfixed will be further discussed.
 
 </div></b>
 </div></b>
