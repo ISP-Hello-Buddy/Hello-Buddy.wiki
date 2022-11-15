@@ -8,8 +8,6 @@ The objective of this iteration is to completely user can sort the event by type
 3. Users can add picture to their event.
 4. Admin create event on admin page.
     
-
-
 ## Tasks
 1. Create a category of the events and let users choose their own type of category in their events.
 2. Create the join and leave button.
@@ -24,6 +22,8 @@ The objective of this iteration is to completely user can sort the event by type
 - Users can add picture to their own event.
 - Admin can create event on admin page.
 
+## Retrospective Summary
+This iteration we already improve date and time field to the `DateTimePicker` that make the page look easy to users and also improve another pages to make them look nice. For the join and leave button we have the problems with limit people it can not limit people yet. So, the next iteration we will try to limit people to join the event. It will show `FULL` if the event is already full.
  
 
 
