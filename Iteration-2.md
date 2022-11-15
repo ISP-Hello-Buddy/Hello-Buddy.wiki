@@ -20,3 +20,4 @@ and add a tab bar containing a category for filter events that the user wants, a
 - Hello Buddy web page is initialized and a tab bar is created on the web page. 
 
 ## Retrospective Summary
+We done the plan much earlier than expected and we tried to take the task from the next iteration to try it and it turned out that we were not doing well with Django such as model, view and urls. So we decided to do it in the next iteration and the rest of this iteration we will go to understand more about Django.
