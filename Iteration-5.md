@@ -14,7 +14,7 @@ The objective of this iteration is to completely when some event is full another
 2. Implement host can not join their own event.
 3. Display joined event and created event on user profile.
 4. Implement user can edit profile.
- 
+
 ## Evaluation criteria
 - When the event is full. It will show `FULL` that users can not join.
 - When you are the host of that event. It will show `YOU ARE HOST` and you can not join that event.
@@ -22,3 +22,6 @@ The objective of this iteration is to completely when some event is full another
 - User can add profile picture.
 - Joined event show on profile.
 - Created event show on profile.
+
+## Retrospective Summary
+For the problems on iteration4 now we can limit people to join in each event. And we are going good with the user profile. Users can add their own picture and also can see history of created and joined. 
