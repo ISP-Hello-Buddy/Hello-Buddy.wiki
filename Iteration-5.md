@@ -24,4 +24,4 @@ The objective of this iteration is to completely when some event is full another
 - Created event show on profile.
 
 ## Retrospective Summary
-For the problems on iteration4 now we can limit people to join in each event. And we are going good with the user profile. Users can add their own picture and also can see history of created and joined. 
+For the problems on iteration4 now we can limit people to join in each event. And we are going good with the user profile. Users can add their own picture and also can see history of created and joined. We have a problem with user profile page on history some information about does not contain on the box. So, we will find the way to solve it 
