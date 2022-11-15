@@ -17,7 +17,7 @@ The objective of this iteration is to completely user can create an account and 
 5. Login menu on the tab bar can link to the login page and register also.
 6. Create Unitest of user authentication.
 7. Create about us webpage.
-8. Create user profile.
+8. Create user profile as a model.
 9. Initialize create event feature.
 10. Login required before create event.
 11. User can add detail to event.
