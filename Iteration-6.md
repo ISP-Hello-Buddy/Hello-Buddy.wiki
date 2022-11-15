@@ -1,5 +1,5 @@
 ## Goal
-The objective of this iteration is to completely user can use social account on the web and host of event can edit event and delete event.
+The objective of this iteration is to completely user can use social account on the web and each event must have a map.
 
 ## Features
 1. Users can login via social account.
