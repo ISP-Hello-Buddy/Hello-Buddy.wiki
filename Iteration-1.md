@@ -24,4 +24,4 @@ The objective of this iteration is to completely write the proposal of the proje
 6. Complete wiki pages and plan.
 
 ## Retrospective Summary
-All the document is looking great. We feel the plan that we do is looking good to do in each iteration. We got a problem with the screen mockup, we are not sure that we can follow up the mockup but for the next iteration we will start the project web and try to follow the mockup.  
+All the document is looking great. We feel the plan that we do is looking good to do in each iteration. We got a problem with the screen mockup, we are not sure that we can follow up the screen mockup but for the next iteration we will start the project web and try to follow the screen mockup.  
