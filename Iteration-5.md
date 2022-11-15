@@ -1,5 +1,5 @@
 ## Goal
-The objective of this iteration is to completely when some event is full another user can not join that event and host of event can not join their own event.
+The objective of this iteration is to completely when some event is full another user can not join that event and host of event can not join their own event. And user can edit their own profile and on their profile show the history of created and joined.
 
 ## Features
 1. When the event is full another users can not join that event.
