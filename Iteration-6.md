@@ -17,5 +17,7 @@ The objective of this iteration is to completely user can use social account on 
 ## Evaluation criteria
 - Login via social account.
 - The web application have the map to mark location in each event.
+- Users can check map for their own place when create event.
 
 ## Retrospective summary
+We improve UI on this iteration to make it clean and we can use map api for each event but we have some problems about map some developer can not run the program that implement map api. So what we will do next is we will try to find a solution to it.
