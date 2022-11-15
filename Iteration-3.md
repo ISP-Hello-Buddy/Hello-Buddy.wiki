@@ -34,5 +34,4 @@ The objective of this iteration is to completely user can create an account and 
 
 
 ## Retrospective Summary
-From the iteration 2 we have many time to learn about Django. So, in this iteration we can do many thing in part of model, view and urls that mean now we have create page for the event.
-
+From the iteration 2 we have many time to learn about Django. So, in this iteration we can do many thing in part of model, view and urls that mean now we have create page for the event but UX/UI on the create event page is not good enough. The date and time field on create event page we will improve to the `DateTimePicker`.
