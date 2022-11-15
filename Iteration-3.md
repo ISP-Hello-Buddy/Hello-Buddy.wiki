@@ -34,4 +34,5 @@ The objective of this iteration is to completely user can create an account and 
 
 
 ## Retrospective Summary
+From the iteration 2 we have many time to learn about Django. So, in this iteration we can do many thing in part of model, view and urls that mean now we have create page for the event.
 
