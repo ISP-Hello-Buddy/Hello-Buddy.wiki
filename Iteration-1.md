@@ -30,5 +30,5 @@ The objective of this iteration is to completely write the proposal of the proje
 ### What went wrong?
 - We got a problem with the screen mockup, we are not sure that we can follow up the screen mockup.
 
-### Way to improve
+### What to do next?
 - For the next iteration we will start the project web and try to follow the screen mockup.  
