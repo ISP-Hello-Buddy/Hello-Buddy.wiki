@@ -20,4 +20,11 @@ The objective of this iteration is to completely delete feature that host can de
 - Host can delete their own event.
 
 ## Retrospective Summary
-In this iteration, we finally find out the error from the map that we install some package that we did not use that why the map is error when run on another developer and This iteration we also create a test for a map to avoid an error. At the first, we decide to deploy the web this week but from that we said we have problems with the map now we can fix it so in, the next iteration we will deploy this web application.
+### What went right?
+- In this iteration, we finally find out the error from the map that we install some package that we did not use that why the map is error when run on another developer and This iteration we also create a test for a map to avoid an error.
+
+### What went wrong?
+- At the first, we decide to deploy the web this week but from that we said we have problems with the map now we can fix it.
+
+### What to do next?
+- So in the next iteration we will deploy this web application.
