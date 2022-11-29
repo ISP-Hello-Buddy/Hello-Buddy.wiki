@@ -1,4 +1,5 @@
 ## Goal
+The objective of this iteration is to completely create all test and deploy on Heroku.
 
 
 ## Features
@@ -19,10 +20,10 @@
 
 ## Retrospective Summary
 ### What went right?
-- 
+- We are going good to deploy on Heroku and use Postgres database when on Heroku.
 
 ### What went wrong?
-- 
+- Test still not cover all the error.
 
 ### What to do next?
-- 
+- Still write a test to cover all error.
