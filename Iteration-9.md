@@ -13,10 +13,10 @@ The objective of this iteration is to completely project presentation and fix an
 
 ## Retrospective Summary
 ### What went right?
-- 
+- Everything finish on time.
 
 ### What went wrong?
-- 
+- some feature still has an error
 
 ### What to do next?
-- 
+- Improve UX/UI and fix remaining defect.
